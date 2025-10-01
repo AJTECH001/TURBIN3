@@ -15,3 +15,8 @@ node_modules
 
 #!.yarn/cache
 .pnp.*
+*dev-wallet.json
+*Turbin3-wallet.json
+
+node_modules/
+dist/
